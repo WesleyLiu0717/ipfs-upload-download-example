@@ -1,0 +1,28 @@
+# 相依套件
+node_modules/
+
+# 環境變數（包含敏感資訊）
+.env
+
+# 日誌
+*.log
+npm-debug.log*
+
+# 作業系統
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# 測試檔案和下載的檔案
+downloaded_*
+downloaded-*
+test_*
+temp-*
+uploads/
+downloads/
+
+# Yarn
+yarn.lock
